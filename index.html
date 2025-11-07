@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibad Ar Rahman — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="fade">
+      <div class="brand">
+        <div class="logo">IA</div>
+        <div>
+          <div class="name">Ibad Ar Rahman</div>
+          <div class="role">Front-end Developer & Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeBtn" title="Ganti Tema">🌗</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero fade">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Hi, saya <span class="highlight">Ibad</span> 👋</h1>
+            <p class="lead">Saya membuat antarmuka modern, responsif, dan menyenangkan. Fokus pada UI/UX, animasi halus, dan pengalaman pengguna terbaik.</p>
+
+            <div class="cta">
+              <a href="#contact" class="btn-primary">Contact Me</a>
+              <a href="#projects" class="btn-outline">See Projects</a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <img src="image/WhatsApp Image 2025-10-06 at 07.14.36_a954443d.jpg" alt="Foto Profil Ibad">
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="fade">
+        <h2>About Me</h2>
+        <p>Saya seorang developer yang berfokus pada tampilan depan (front-end) dan desain. Saya percaya setiap elemen antarmuka harus memiliki tujuan dan memberikan pengalaman terbaik bagi pengguna.</p>
+      </section>
+
+      <section id="projects" class="fade">
+        <h2>Projects</h2>
+        <div class="projects">
+          <div class="card">
+            <div class="card-img">📊</div>
+            <h3>Dashboard Analytics</h3>
+            <p>Responsive dashboard dengan grafik dan filter interaktif.</p>
+          </div>
+          <div class="card">
+            <div class="card-img">🛍️</div>
+            <h3>E-commerce UI</h3>
+            <p>Halaman produk yang bersih dengan animasi interaksi modern.</p>
+          </div>
+          <div class="card">
+            <div class="card-img">⚙️</div>
+            <h3>Micro-interactions</h3>
+            <p>Animasi kecil untuk meningkatkan pengalaman pengguna.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="fade">
+        <h2>Contact</h2>
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <input type="text" id="name" placeholder="Nama Lengkap" required>
+          <input type="email" id="email" placeholder="Email" required>
+          <textarea id="message" placeholder="Pesan Anda..." required></textarea>
+          <button class="btn-primary" type="submit">Kirim Pesan</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="fade">
+      <p>© <span id="year"></span> Ibad Ar Rahman — Built with ❤️ & Code</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
